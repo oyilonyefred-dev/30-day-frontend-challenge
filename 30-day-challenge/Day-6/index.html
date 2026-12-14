@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+
+    <style>
+        body{ zoom: 80%; 
+        max-width: 700px;}
+    </style>
+</head>
+
+<body>
+
+    <h1>Student Registration Form</h1>
+    <p>Please fill in your details below</p>
+
+    <form action="#" method="post">
+
+    <fieldset>
+
+        <legend> Student Details</legend>
+
+        <label for="fullname"> Full Name:</label>
+        <input type="text" id="fullname" name="fullname" required>
+
+              <br><br>
+
+        <label for="email">Email Address:</label>
+        <input type="email" id="email" name="email" required>
+
+               <br><br>
+
+        <label for="password"> Password:</label>
+        <input type="password" id="password" name="password" required>
+
+               <br><br>
+
+        <label for="dob"> Date Of Birth:</label>
+        <input type="date" id="dob" name="dob">
+
+               <br><br>
+
+        <p>Gender:</p>
+
+        <input type="radio" id="male" name="gender" value="Male">
+        <label for="male">Male</label>
+
+        <input type="radio" id="female" name="gender" value="female">
+        <label for="female">Female</label>
+    </fieldset>
+        
+      <br>
+
+    <fieldset>
+        <legend>Course Information</legend>
+
+        <label for="Course"> Choose a Course:</label>
+         
+        <select id="course" name="course">
+        <option value="HTML"> HTML</option>
+        <option value="CSS">CSS</option>
+        <option value="JavaScript">JavaScript</option>
+
+        </select>
+
+          <br><br>
+
+    <p>Select Your Interests:</p>
+
+    <input type="checkbox" id="coding" name="interests" value="coding">
+    <label for="coding">Coding</label>
+
+    <input type="checkbox"  id="design" name="interest" value="Design">
+    <label for="design"> Design</label>
+
+    <input type="checkbox" id="technology" name="interests" value="Technology">
+    <label for="technology"> Technology</label>
+
+        <br><br> 
+
+    <label for="message"> Your Message:</label>
+
+      <br>
+
+    <textarea id="message" name="message" rows="5" cols="30"></textarea>
+
+    </fieldset>
+
+    <br> 
+
+    <button type="submit"> Submit</button>
+
+    <button type="reset">Reset</button>
+      </form>
+   </body>
+</html>

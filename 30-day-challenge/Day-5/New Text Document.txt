@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day 5</title>
+</head>
+<body>
+    <table border="1">
+      <caption> My Weekly Class Timetable</caption>
+
+      <thead>
+       <tr>
+           <th scope="col">Time</th>
+           <th scope="col">Monday</th>
+           <th scope="col">Tuesday</th>
+           <th scope="col">Wednesday</th>
+           <th scope="col">Thursday</th>
+           <th scope="col">Friday</th>
+       </tr>
+
+      </thead>
+
+       <tbody>
+        <tr>
+            <th scope="row">9:00 - 10:00</th>
+            <td>HTML</td>
+            <td>CSS</td>
+            <td rowspan="2">JavaScript</td>
+            <td>Pyton</td>
+            <td>Computer Studies</td>
+        </tr>
+        <tr>
+        <th scope="row"> 10:00 - 11:00</th>
+         
+        <td>CSS</td>
+        <td>HTML</td>
+        <td>Pyton</td>
+        <td>Computer Studies</td>
+
+        <tr>
+            <td colspan="6" style="text-align: center;">BREAK</td>
+        </tr>
+
+        <tr>
+        <th scope="row">11:00 - 12:00</th>
+        <td>Java Script</td>
+        <td>Pyton</td>
+        <td>HTML</td>
+        <td>CSS</td>
+        <td>Web Design</td>
+        
+    </tr>
+
+
+    <tr>
+        <th scope="row">12:00 - 1:00</th>
+
+        <td>Pyton</td>
+        <td>Web Design</td>
+        <td>CSS</td>
+        <td>Java Script</td>
+        <td> HTML</td>
+    </tr>
+
+       </tbody>
+
+       <tfoot>
+        <tr>
+            <td colspan="6" style="text-align: center;"> Class: Software Development</td>
+        </tr>
+       </tfoot>
+
+    </table>
+</body>
+</html>
