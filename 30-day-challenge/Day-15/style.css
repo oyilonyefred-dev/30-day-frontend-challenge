@@ -38,5 +38,18 @@
 
 h1 {
     text-align: center;
-    
+}
+.navbar {
+
+    display: flex;
+    justify-content: flex-end;
+    gap: 15px;
+}
+
+.navbar a {
+    text-decoration: none;
+    background-color: lightblue;
+    padding: 10px 10px;
+    border: 2px solid;
+    border-radius: 5px ;
 }
