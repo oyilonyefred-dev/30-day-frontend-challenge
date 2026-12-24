@@ -60,3 +60,35 @@ nav a {
     border-radius: 8px;
 }
 
+.back-to-top {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 100;
+    background-color: purple;
+    color: white;
+    padding: 10px;
+    text-decoration: none;
+    border-radius: 5px;
+    
+}
+
+.inspo-gallery {
+    margin-top: 40px;
+    padding: 20px;
+}
+
+.inspo-gallery .gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px;
+}
+
+.inspo-gallery .gallery img {
+    width: 100%;
+    height: 250px;
+    object-fit: contain;
+    border-radius: 10px;
+}
+
+
