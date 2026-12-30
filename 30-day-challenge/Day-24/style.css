@@ -1,0 +1,35 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: lavender;
+    text-align: center;
+    padding: 30px;
+}
+
+h1 {
+    color: purple;
+}
+
+p {
+    font-size: 18px;
+}
+
+button {
+    background-color: purple;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+img {
+    display: block;
+    width: 200px;
+    margin: 20px auto;
+}
+
+.highlight {
+    background-color: yellow;
+    padding: 10px;
+    border-radius: 5px;
+}
